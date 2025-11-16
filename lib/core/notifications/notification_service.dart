@@ -34,7 +34,7 @@ class NotificationService {
     final data = message.data;
     final keyword = data['keyword'];
 
-    if (keyword == 'FORNITE') {
+    if (keyword == 'FIREBASE') {
       await _storageService.clearAllData();
     }
   }

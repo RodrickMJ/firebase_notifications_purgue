@@ -20,16 +20,16 @@ class HomeViewModel {
   }
 
   Future<void> saveDummyData() async {
-    final dummyData = {
-      'nombre_completo': 'Rodrigo Lopez Gomez',
-      'email': 'musashi@samurai.jp',
-      'telefono': '+52 967 1393797',
-      'direccion': 'Colonia San Juan de Dios, San Cristóbal',
-      'fecha_nacimiento': '27/10/2001',
-      'curp': 'MUMS840312HCHLSR09',
-      'rfc': 'MUMS840312ABC',
-      'password_hash': 'a3f5d9c8e2b1f4a7d6c9e8b2a1f5d4c3',
-      'token_sesion': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9',
+     final dummyData = {
+      'nombre_completo': 'Manuel Alejandro',
+      'email': 'pruebas@gmail.comn',
+      'telefono': '+52 961 2520447',
+      'direccion': 'Chiapa de Corzo, Chiapas, México',
+      'fecha_nacimiento': '01/11/2004',
+      'curp': 'PATL840312HCHLSR09',
+      'rfc': 'PATL840312ABC',
+      'password_hash': 'a4f5d9c8e2b1f4a7d6c9e8b2a1f5d4c3',
+      'token_sesion': 'affafsafafasfsafafasfasfafafaf3312312',
     };
 
     await _storageService.saveMultipleData(dummyData);
